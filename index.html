@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Proyecto 1 — TODOS API (HTML+CSS+JS)</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <header class="container">
+    <h1>Proyecto 1 </h1>
+    <p class="muted">
+      API: <code>https://todoapitest.juansegaliz.com</code> ·
+      <a target="_blank" href="https://todoapitest.juansegaliz.com/swagger/index.html">Swagger</a>
+    </p>
+    
+  </header>
+
+  <main class="container grid">
+    <!-- LISTAR -->
+    <section class="card">
+      <h2>Listar todos</h2>
+      
+      <button id="btnList">GET /todos</button>
+      <pre id="listOut" class="out"></pre>
+    </section>
+
+    <!-- GET POR ID -->
+    <section class="card">
+      <h2>Consultar por ID</h2>
+      <div class="row">
+        <label>ID</label>
+        <input id="getId" placeholder="ejemplo:355"/>
+      </div>
+      <button id="btnGet">GET /todos/{id}</button>
+      <pre id="getOut" class="out"></pre>
+    </section>
+
+    <!-- CREAR -->
+    <section class="card">
+      <h2>Crear</h2>
+      <div class="row">
+        <label>Título</label>
+        <input id="cTitle" placeholder="Aprender Docker"/>
+      </div>
+      <div class="row">
+        <label>Completado</label>
+        <input id="cDone" type="checkbox"/>
+        <label style="margin-left:auto">Prioridad</label>
+        <input id="cPriority" type="number" min="1" max="3" value="3" style="max-width:80px"/>
+      </div>
+      <button id="btnCreate">POST /todos</button>
+      <pre id="createOut" class="out"></pre>
+    </section>
+
+    <!-- ACTUALIZAR -->
+    <section class="card">
+      <h2>Actualizar</h2>
+      <div class="row">
+        <label>ID</label>
+        <input id="uId" placeholder="ID a actualizar"/>
+      </div>
+      <div class="row">
+        <label>Título</label>
+        <input id="uTitle" placeholder="Nuevo título"/>
+      </div>
+      <div class="row">
+        <label>Completado</label>
+        <input id="uDone" type="checkbox"/>
+        <label style="margin-left:auto">Prioridad</label>
+        <input id="uPriority" type="number" min="1" max="3" value="3" style="max-width:80px"/>
+      </div>
+      <button id="btnUpdate">PUT /todos/{id}</button>
+      <pre id="updateOut" class="out"></pre>
+    </section>
+
+    <!-- ELIMINAR -->
+    <section class="card">
+      <h2>Eliminar</h2>
+      <div class="row">
+        <label>ID</label>
+        <input id="dId" placeholder="ID a eliminar"/>
+      </div>
+      <button id="btnDelete">DELETE /todos/{id}</button>
+      <pre id="deleteOut" class="out"></pre>
+    </section>
+  </main>
+
+  <footer class="container">
+    <p class="muted small"> HTML + CSS + JS </p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
